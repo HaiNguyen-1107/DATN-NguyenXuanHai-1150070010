@@ -12,7 +12,8 @@ Mã nguồn thực nghiệm, cơ sở dữ liệu và ứng dụng web phục v�
 
 ```text
 ├── data/                # Dữ liệu giao dịch Olist (7 bảng cốt lõi) và 3 bảng đặc trưng đã tổng hợp
-├── notebooks/           # 5 Jupyter Notebook thực nghiệm (01 -> 05) và 3 kịch bản khởi tạo PostgreSQL
+├── database/            # Kịch bản SQL khởi tạo 9 bảng PostgreSQL 17 và script nạp dữ liệu
+├── notebooks/           # 5 Jupyter Notebook thực nghiệm (01 -> 05)
 ├── models/              # Các mô hình đã huấn luyện (.joblib), bộ hiệu chuẩn Platt và artifacts tiền xử lý
 ├── reports/             # Biểu đồ thực nghiệm 300 DPI, sơ đồ ERD, sơ đồ kiến trúc và ảnh giao diện web
 ├── backend/             # Tầng xử lý API, phân khúc RFM, huấn luyện ML và giải thích SHAP (FastAPI)

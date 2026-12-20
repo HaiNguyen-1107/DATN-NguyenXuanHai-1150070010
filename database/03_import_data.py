@@ -1,3 +1,7 @@
+"""Nạp dữ liệu CSV từ thư mục data/ vào 9 bảng quan hệ của PostgreSQL 17 (datn_olist)."""
+
+from __future__ import annotations
+
 import io
 import os
 import sys
@@ -22,11 +26,28 @@ engine = create_engine(
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
-def import_table(csv_file, table_name, dtype=None, parse_dates=None):
+def import_table(
+    csv_file: str,
+    table_name: str,
+    dtype: dict | None = None,
+    parse_dates: list[str] | None = None,
+) -> None:
+    """Đọc tệp CSV và nạp vào bảng đích trong PostgreSQL."""
+    csv_path = DATA_DIR / csv_file
+    if not csv_path.exists():
+        print(f"[SKIP] Khong tim thay tep {csv_file} cho bang {table_name}.")
+        return
     print(f"[INFO] Dang nap bang {table_name}...", end=" ")
     t0 = time.time()
-    df = pd.read_csv(DATA_DIR / csv_file, dtype=dtype, parse_dates=parse_dates)
-    df.to_sql(table_name, engine, if_exists="append", index=False, method="multi", chunksize=1000)
+    df = pd.read_csv(csv_path, dtype=dtype, parse_dates=parse_dates)
+    df.to_sql(
+        table_name,
+        engine,
+        if_exists="append",
+        index=False,
+        method="multi",
+        chunksize=1000,
+    )
     print(f"[OK] {len(df):,} dong ({time.time() - t0:.1f}s)")
 
 
@@ -57,11 +78,19 @@ if __name__ == "__main__":
         parse_dates=["review_creation_date", "review_answer_timestamp"],
     )
     import_table("customer_features.csv", "customer_features")
+    import_table("customer_segments.csv", "customer_segments")
 
-    print("\n[DONE] Nap du lieu vao PostgreSQL hoan tat.")
+    print("\n[DONE] Nap du lieu vao 9 bang PostgreSQL hoan tat.")
     tables = [
-        "customers", "orders", "products", "sellers",
-        "order_items", "order_payments", "order_reviews", "customer_features",
+        "customers",
+        "orders",
+        "products",
+        "sellers",
+        "order_items",
+        "order_payments",
+        "order_reviews",
+        "customer_features",
+        "customer_segments",
     ]
     with engine.connect() as conn:
         for t in tables:
