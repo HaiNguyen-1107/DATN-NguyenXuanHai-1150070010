@@ -1,7 +1,5 @@
 /**
- * Giao diện và tương tác cho Trang 5: Đánh giá 4 Mô hình ML & Huấn luyện lại Pipeline.
- * Thiết kế lại hoàn toàn theo chuẩn Modern SaaS Analytics Craft (Unified Evaluation Ribbon,
- * Clean Leaderboard, Tonal Confusion Matrix, Progressive Disclosure Drawer & Anti-Leakage Pipeline).
+ * Giao diện và xử lý tương tác cho Trang 5: Đánh giá 4 Mô hình ML & Huấn luyện lại Pipeline.
  */
 window.PageModels = (() => {
   const state = {

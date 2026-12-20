@@ -1,7 +1,5 @@
 /**
- * Giao diện và logic xử lý cho Trang 2: Nguồn dữ liệu & Chuẩn hóa (Data Source & Importer).
- * Thiết kế lại hoàn toàn theo chuẩn Modern SaaS Onboarding Craft (Minimal Stepper,
- * Hairline Metric Strips, Calm Dropzone, Anti-Leakage Rules & Progressive Disclosure Drawer).
+ * Giao diện và xử lý tương tác cho Trang 2: Nguồn dữ liệu & Chuẩn hóa CSV.
  */
 window.PageData = (() => {
   const state = {

@@ -1,5 +1,5 @@
 -- ============================================
--- BLOCK 3: Tạo database và schema cho DATN
+-- Khởi tạo cơ sở dữ liệu datn_olist (UTF-8)
 -- ============================================
 
 -- 1. Tạo database

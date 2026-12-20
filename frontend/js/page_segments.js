@@ -1,7 +1,5 @@
 /**
- * Giao diện và tương tác cho Trang 3: Phân khúc Khách hàng RFM & K-Means.
- * Thiết kế lại hoàn toàn theo chuẩn Modern SaaS Analytics Craft (Unified Cluster Ribbon,
- * Asymmetric Chart Pair, Full-Width Table + Fooji-style Slide-Over Customer Profile Drawer).
+ * Giao diện và xử lý tương tác cho Trang 3: Phân khúc Khách hàng RFM & K-Means.
  */
 window.PageSegments = (() => {
   const state = {
@@ -578,7 +576,7 @@ window.PageSegments = (() => {
         </div>
       </header>
 
-      <!-- 2. Lưới Thẻ Cụm RFM Độc lập Tương tác (Horizon + Volt Pro Elevated Craft) -->
+      <!-- 2. Lưới Thẻ Cụm RFM -->
       <section class="space-y-3.5 searchable-card" data-keywords="champions potential loyalists recent low spenders hibernating lost rfm phan khuc doanh thu" aria-label="${fmtInt(ov.optimal_k || segs.length)} phân khúc khách hàng RFM">
         <div class="seg-cluster-grid">
           ${segs
@@ -678,7 +676,7 @@ window.PageSegments = (() => {
         </div>
       </section>
 
-      <!-- 4. Bảng Tra cứu Khách hàng Toàn chiều rộng (Chuẩn Volt Pro + Horizon, chống dính lề) -->
+      <!-- 4. Bảng Tra cứu Khách hàng -->
       <section class="dash-card searchable-card" data-keywords="tra cuu danh sach ho so khach hang loc recency monetary xuat csv">
         <div class="ui-table-head">
           <div>

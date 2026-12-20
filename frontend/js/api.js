@@ -1,5 +1,5 @@
 /**
- * Lớp giao tiếp API giữa Frontend và FastAPI Backend (Trang 1, Trang 2, Trang 3 & Trang 4).
+ * Lớp giao tiếp REST API giữa Frontend và FastAPI Backend (Trang 1 đến Trang 5).
  */
 window.AppAPI = (() => {
   async function requestJson(url, options = {}) {

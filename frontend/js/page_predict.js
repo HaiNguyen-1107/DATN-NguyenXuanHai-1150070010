@@ -1,10 +1,5 @@
 /**
- * Giao diện và tương tác cho Trang 4: Dự báo Mua lại 180 ngày & Giải thích AI (SHAP).
- * Thiết kế lại hoàn toàn theo chuẩn Explainable AI UX (Google PAIR) & Fooji Editorial Craft:
- * - Tiêu đề trực tiếp trên nền + Ngăn kéo chú giải Platt / SHAP Log-odds
- * - Studio Chấm điểm & SHAP Waterfall hợp nhất (Zero Card-in-Card, Fooji Underline Tabs)
- * - Global SHAP Bar (Focal Highlighting) & Beeswarm
- * - Bảng Danh sách Ưu tiên AI toàn chiều rộng (20% Kiểm định / 100% Toàn bộ mới nhất)
+ * Giao diện và xử lý tương tác cho Trang 4: Dự báo Mua lại 180 ngày & Giải thích AI (SHAP).
  */
 window.PagePredict = (() => {
   const state = {
@@ -713,7 +708,7 @@ window.PagePredict = (() => {
       ${outOfDomainBanner}
       ${missingCustBanner}
 
-      <!-- 2. Studio Chấm điểm Cá nhân & Giải thích Local SHAP Waterfall (Fooji Underline Tabs) -->
+      <!-- 2. Khu vực Chấm điểm Cá nhân & Giải thích Local SHAP Waterfall -->
       <section class="ai-studio-card searchable-card" data-keywords="du bao shap waterfall platt what-if log-odds xac suat">
         <div class="ai-tab-bar">
           <div class="ai-tabs" role="tablist">

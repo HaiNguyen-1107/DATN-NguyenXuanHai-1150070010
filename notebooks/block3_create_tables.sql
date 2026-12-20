@@ -78,7 +78,7 @@ CREATE TABLE IF NOT EXISTS order_reviews (
     PRIMARY KEY (review_id, order_id)
 );
 
--- 8. Bảng đặc trưng khách hàng (kết quả EDA Block 2)
+-- 8. Bảng đặc trưng khách hàng (tổng hợp RFM)
 CREATE TABLE IF NOT EXISTS customer_features (
     customer_unique_id  VARCHAR(50) PRIMARY KEY,
     recency             INT,

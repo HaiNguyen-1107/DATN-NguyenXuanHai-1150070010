@@ -1,6 +1,5 @@
 /**
- * Giao diện và tương tác cho Trang 1: Tổng quan Khách hàng & Phân tích Hành vi.
- * Thiết kế theo chuẩn Modern Analytics Craft (Progressive Disclosure, Focal Highlighting, Zero Card-in-Card).
+ * Giao diện và xử lý tương tác cho Trang 1: Tổng quan Khách hàng & Phân tích Hành vi.
  */
 window.PageOverview = (() => {
   const state = {
@@ -614,7 +613,7 @@ window.PageOverview = (() => {
                </button>
              </div>`
           : `
-      <!-- 2. Lưới 4 Thẻ KPI Độc lập Nhịp điệu (Horizon 2-Zone + Volt Pro Micro-Visuals) -->
+      <!-- 2. Lưới 4 Thẻ KPI tổng quan -->
       <section class="ov-kpi-grid" aria-label="Các chỉ số cốt lõi">
         <!-- KPI 1 -->
         <div class="ov-kpi-card searchable-card" data-keywords="tong don hoan thanh delivered order giao dich">
@@ -914,7 +913,7 @@ window.PageOverview = (() => {
                   )
           }
 
-          <!-- Thẻ 3: Tỷ lệ mua lại theo Đánh giá sao (Cột Viên Thuốc trong Rãnh Dọc — Volt Pro Craft) -->
+          <!-- Thẻ 3: Tỷ lệ mua lại theo Đánh giá sao -->
           ${
             !hasCohortBase
               ? renderEmptyCohortCard(

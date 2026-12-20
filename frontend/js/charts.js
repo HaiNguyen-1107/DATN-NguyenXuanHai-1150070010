@@ -1,5 +1,5 @@
 /**
- * Hàm vẽ biểu đồ tương tác Plotly.js cho Trang 1.
+ * Các hàm vẽ biểu đồ tương tác Plotly.js cho hệ thống PulseAI.
  * Tích hợp ResizeObserver để chống tràn khung SVG khi tải lại trang hoặc đổi kích thước màn hình.
  */
 window.AppCharts = (() => {
@@ -859,7 +859,7 @@ window.AppCharts = (() => {
       const xPct = list.map((r) => r.share_pct);
       const maxX = Math.max(...xPct, 1);
 
-      // Focal Highlighting: Top 3 đặc trưng dẫn đầu tô Indigo nhấn, phần còn lại xám slate dịu mắt
+      // Nhấn màu Indigo cho Top 3 đặc trưng dẫn đầu, các biến còn lại dùng màu xám trung tính
       const nTotal = list.length;
       const barColors = list.map((_, idx) => {
         if (idx >= nTotal - 3) return "#4F46E5";
