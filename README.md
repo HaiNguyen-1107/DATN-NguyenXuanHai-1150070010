@@ -6,6 +6,7 @@ Mã nguồn thực nghiệm, cơ sở dữ liệu và ứng dụng web phục v�
 - **Giảng viên hướng dẫn:** TS. Dương Thị Thúy Nga
 - **Bộ dữ liệu:** Brazilian E-Commerce Public Dataset by Olist (`96.478` đơn giao thành công, `93.358` khách hàng duy nhất)
 - **Ứng dụng web trực tuyến (Demo):** https://pulseai-ecommerce-web.onrender.com
+- **Video Demo hệ thống (YouTube):** https://youtu.be/FD1s59MOJo4?si=zDl9O-VjHyeyaGkx
 
 ## 1. Cấu trúc thư mục
 
@@ -16,6 +17,7 @@ Mã nguồn thực nghiệm, cơ sở dữ liệu và ứng dụng web phục v�
 ├── reports/             # Biểu đồ thực nghiệm 300 DPI, sơ đồ ERD, sơ đồ kiến trúc và ảnh giao diện web
 ├── backend/             # Tầng xử lý API, phân khúc RFM, huấn luyện ML và giải thích SHAP (FastAPI)
 ├── frontend/            # Giao diện web đơn trang SPA (HTML5, Tailwind CSS, Plotly.js)
+├── Videodemo/           # Liên kết video demo vận hành hệ thống
 ├── web_app.py           # Điểm khởi chạy ứng dụng web PulseAI
 ├── requirements.txt     # Danh sách thư viện Python
 └── .env.example         # Mẫu cấu hình kết nối PostgreSQL 17
