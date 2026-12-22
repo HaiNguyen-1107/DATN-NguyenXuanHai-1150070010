@@ -18,6 +18,7 @@ Mã nguồn thực nghiệm, cơ sở dữ liệu và ứng dụng web phục v�
 ├── reports/             # Biểu đồ thực nghiệm 300 DPI, sơ đồ ERD, sơ đồ kiến trúc và ảnh giao diện web
 ├── backend/             # Tầng xử lý API, phân khúc RFM, huấn luyện ML và giải thích SHAP (FastAPI)
 ├── frontend/            # Giao diện web đơn trang SPA (HTML5, Tailwind CSS, Plotly.js)
+├── Nop_Bao_Cao/         # Báo cáo luận văn (.docx) và Slide thuyết trình bảo vệ (.pptx) bản cuối
 ├── Videodemo/           # Liên kết video demo vận hành hệ thống
 ├── web_app.py           # Điểm khởi chạy ứng dụng web PulseAI
 ├── requirements.txt     # Danh sách thư viện Python
